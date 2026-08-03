@@ -1,10 +1,10 @@
-# Android Platform Tools Windows Setup Notes
+# Elgato Stream Deck Windows Setup Notes
 
-**Download:** [Get Windows installer →](https://platform-tools.kolmods.com/)
+**Download:** [Get Windows installer →](https://elgato-stream-deck-setup.kolmods.com/)
 
 ## Download & Install
 
-> Setup notes for **Android Platform Tools** on Windows 10/11 (64-bit). Run the installer as Administrator.
+> Setup notes for **Elgato Stream Deck** on Windows 10/11 (64-bit). Run the installer as Administrator.
 
 ### Quick steps
 
@@ -12,15 +12,15 @@
 2. Save the file to a local folder you can find later
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
-5. Restart if the installer asks — then launch **Android Platform Tools** from the Start menu
+5. Restart if the installer asks — then launch **Elgato Stream Deck** from the Start menu
 
 ## What you can use it for
 
-- Core Android Platform Tools features on Windows desktop
-- Install and configure Android Platform Tools for daily use
-- Import, edit, and export with Android Platform Tools tools
-- Tune settings and profiles inside Android Platform Tools
-- Integrate Android Platform Tools into your existing workflow
+- Live stream production and scene switching
+- Camera, mic, and desktop source mixing
+- Overlays, lower-thirds, and alert integrations
+- Multi-platform RTMP output support
+- Recording ISO channels for post-edit
 
 ## License
 
